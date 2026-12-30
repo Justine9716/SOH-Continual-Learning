@@ -1,0 +1,74 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: LiNCA #4
+Case: Case2
+Model: LSTM
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: CY25-025_1-#4_analysis.xlsx
+Selected features: ['Mean_ada', 'ICPA', 'DVVA']
+Sequence length: 6
+Number of observations: 345
+Number of sequences: 340
+
+Data partition:
+Training set:   204 samples [0-203]
+Validation set: 68 samples [204-271]
+Test set:       68 samples [272-339]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 3
+Hidden dimension: 64
+Number of LSTM layer: 2
+Fully connected dimension: 64
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.0001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [1/300] - Train Loss: 0.070838, Val Loss: 0.033141
+Epoch [10/300] - Train Loss: 0.003575, Val Loss: 0.043616
+Epoch [20/300] - Train Loss: 0.002058, Val Loss: 0.031400
+Epoch [30/300] - Train Loss: 0.001703, Val Loss: 0.002091
+Epoch [40/300] - Train Loss: 0.001293, Val Loss: 0.000970
+Epoch [50/300] - Train Loss: 0.001391, Val Loss: 0.002187
+
+Early stopping triggered at epoch 52.
+Best validation loss: 0.000933
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000109
+RMSE: 0.010455
+MAE:  0.008524
+MAPE: 1.1447%
+R²:   0.641129
+
+Prediction file: LSTM-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 6.63 s
+Total parameters: 49,469
+Inference time: 0.0510 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

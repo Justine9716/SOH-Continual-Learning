@@ -1,0 +1,78 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: LiNCA #4
+Case: Case2
+Model: BiLSTM-KAN
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: CY25-025_1-#4_analysis.xlsx
+Selected features: ['Mean_ada', 'ICPA', 'DVVA']
+Sequence length: 6
+Number of observations: 345
+Number of sequences: 340
+
+Data partition:
+Training set:   204 samples [0-203]
+Validation set: 68 samples [204-271]
+Test set:       68 samples [272-339]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 3
+Number of BiLSTM layers: 2
+Hidden dimension: 64
+Number of KAN layers: 2
+KAN dimension1: 128
+KAN dimension2: 20
+Spline order: 3
+Grid size: 5
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.0008
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [  1/300] | Train Loss: 0.222431 | Val Loss: 0.480588
+Epoch [  5/300] | Train Loss: 0.026674 | Val Loss: 0.015053
+Epoch [ 10/300] | Train Loss: 0.002094 | Val Loss: 0.008384
+Epoch [ 15/300] | Train Loss: 0.003681 | Val Loss: 0.011742
+Epoch [ 20/300] | Train Loss: 0.002629 | Val Loss: 0.004772
+
+Early stopping triggered after 20 consecutive epochs
+without improvement in validation loss.
+Best validation loss: 0.001495 (Epoch 2)
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000035
+RMSE: 0.005930
+MAE:  0.003951
+MAPE: 0.5276%
+R²:   0.884560
+
+Prediction file: BiLSTM-KAN-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 2.17 s
+Total parameters: 159,681
+Inference time: 0.1178 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

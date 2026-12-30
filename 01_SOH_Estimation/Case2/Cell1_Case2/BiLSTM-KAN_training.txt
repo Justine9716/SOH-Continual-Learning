@@ -1,0 +1,86 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: Oxford_Cell1
+Case: Case2
+Model: BiLSTM-KAN
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: Cell1_analysis.xlsx
+Selected features: ['Energy_aaa', 'Mean_aaa', 'Kurtosis_aad', 'Mean_add', 'Std_add', 'Skewness_add', 'Mean_dda', 'DVVA']
+Sequence length: 6
+Number of observations: 78
+Number of sequences: 73
+
+Data partition:
+Training set:   43 samples [0-42]
+Validation set: 15 samples [43-57]
+Test set:       15 samples [58-72]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 8
+Number of BiLSTM layers: 2
+Hidden dimension: 64
+Number of KAN layers: 2
+KAN dimension1: 128
+KAN dimension2: 20
+Spline order: 3
+Grid size: 5
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.0008
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [  1/300] | Train Loss: 0.649202 | Val Loss: 0.396648 
+Epoch [  5/300] | Train Loss: 0.048209 | Val Loss: 0.093476 
+Epoch [ 10/300] | Train Loss: 0.068912 | Val Loss: 0.184237 
+Epoch [ 15/300] | Train Loss: 0.005513 | Val Loss: 0.013317 
+Epoch [ 20/300] | Train Loss: 0.017306 | Val Loss: 0.000404
+Epoch [ 25/300] | Train Loss: 0.006965 | Val Loss: 0.018377 
+Epoch [ 30/300] | Train Loss: 0.000221 | Val Loss: 0.001088 
+Epoch [ 35/300] | Train Loss: 0.000256 | Val Loss: 0.000055
+Epoch [ 40/300] | Train Loss: 0.000216 | Val Loss: 0.000238 
+Epoch [ 45/300] | Train Loss: 0.000144 | Val Loss: 0.000034
+Epoch [ 50/300] | Train Loss: 0.000080 | Val Loss: 0.000030 
+Epoch [ 55/300] | Train Loss: 0.000076 | Val Loss: 0.000028 
+Epoch [ 60/300] | Train Loss: 0.000076 | Val Loss: 0.000022 
+
+Early stopping triggered after 20 consecutive epochs
+without improvement in validation loss.
+Best validation loss: 0.000011 (Epoch 41)
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000003
+RMSE: 0.001771
+MAE:  0.001445
+MAPE: 0.1881%
+R²:   0.942309
+
+Prediction file: BiLSTM-KAN-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 1.12 s
+Total parameters: 159,681
+Inference time: 0.0764 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

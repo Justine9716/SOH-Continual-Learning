@@ -1,0 +1,76 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: LiNCA #4
+Case: Case2
+Model: Mamba
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: CY25-025_1-#4_analysis.xlsx
+Selected features: ['Mean_ada', 'ICPA', 'DVVA']
+Sequence length: 6
+Number of observations: 345
+Number of sequences: 340
+
+Data partition:
+Training set:   204 samples [0-203]
+Validation set: 68 samples [204-271]
+Test set:       68 samples [272-339]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 3
+Number of Mamba blocks: 5
+Model dimension: 64
+State dimension: 16
+Kernel size: 4
+Expansion factor: 2
+Fully connected dimension: 64
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [  1/300] | Train Loss: 0.204255 | Val Loss: 0.497274
+Epoch [  5/300] | Train Loss: 0.004789 | Val Loss: 0.002891
+Epoch [ 10/300] | Train Loss: 0.004957 | Val Loss: 0.009547
+Epoch [ 15/300] | Train Loss: 0.002576 | Val Loss: 0.005632
+Epoch [ 20/300] | Train Loss: 0.001652 | Val Loss: 0.012784
+
+Early stopping triggered after 20 consecutive epochs without improvement in validation loss.
+Best validation loss: 0.001777 (Epoch 3)
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000051
+RMSE: 0.007151
+MAE:  0.005310
+MAPE: 0.7140%
+R²:   0.832144
+
+Prediction file: Mamba-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 5.13 s
+Total parameters: 165,033
+Inference time: 0.3574 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

@@ -1,0 +1,76 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: LiFePO4_1 #4
+Case: Case2
+Model: Transformer
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: LiFePO4_1-#4_analysis.xlsx
+Selected features: ['Kurtosis_aad', 'Skewness_daa', 'ICPL', 'ICPA', 'DVVA']
+Sequence length: 6
+Number of observations: 1000
+Number of sequences: 995
+
+Data partition:
+Training set:   597 samples [0-596]
+Validation set: 199 samples [597-795]
+Test set:       199 samples [796-994]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 5
+Feed-forward dimension: 128
+Number of attention heads: 4
+Number of encoder layers: 3
+Fully connected dimension: 80
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [  1/300] | Train Loss: 0.146505 | Val Loss: 0.178847 
+Epoch [  5/300] | Train Loss: 0.017418 | Val Loss: 0.005905
+Epoch [ 10/300] | Train Loss: 0.005586 | Val Loss: 0.000908
+Epoch [ 15/300] | Train Loss: 0.004240 | Val Loss: 0.003759 
+Epoch [ 20/300] | Train Loss: 0.003819 | Val Loss: 0.004906 
+Epoch [ 25/300] | Train Loss: 0.003685 | Val Loss: 0.005651 
+
+Early stopping triggered after 20 consecutive epochs
+without improvement in validation loss.
+Best validation loss: 0.000748 (Epoch 6)
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000006
+RMSE: 0.002485
+MAE:  0.001669
+MAPE: 0.1815%
+R²:   0.632290
+
+Prediction file: Transformer-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 7.82 s
+Total parameters: 143,127
+Inference time: 0.0622 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

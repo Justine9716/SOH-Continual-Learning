@@ -1,0 +1,74 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: LiNCM #8
+Case: Case2
+Model: TCN
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: CY25-05_1-#8_analysis.xlsx
+Selected features: ['Skewness_aad', 'Energy_ada', 'Mean_ada', 'DVV', 'DVVA']
+Sequence length: 6
+Number of observations: 345
+Number of sequences: 340
+
+Data partition:
+Training set:   204 samples [0-203]
+Validation set: 68 samples [204-271]
+Test set:       68 samples [272-339]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 5
+TCN channels: [64, 64, 64]
+Kernel size: 3
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.0001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [1/300] - Train Loss: 0.074732, Val Loss: 0.244970
+Epoch [10/300] - Train Loss: 0.003144, Val Loss: 0.023875
+Epoch [20/300] - Train Loss: 0.001862, Val Loss: 0.013305
+Epoch [30/300] - Train Loss: 0.001109, Val Loss: 0.009370
+Epoch [40/300] - Train Loss: 0.001018, Val Loss: 0.004672
+Epoch [50/300] - Train Loss: 0.000910, Val Loss: 0.000737
+Epoch [60/300] - Train Loss: 0.000550, Val Loss: 0.000581
+
+Early stopping triggered at epoch 67.
+Best validation loss: 0.000563
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000035
+RMSE: 0.005895
+MAE:  0.005108
+MAPE: 0.6765%
+R²:   0.891807
+
+Prediction file: TCN-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 17.68 s
+Total parameters: 67,437
+Inference time: 0.1937 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

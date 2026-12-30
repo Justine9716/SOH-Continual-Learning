@@ -1,0 +1,78 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: Oxford_Cell1
+Case: Case2
+Model: Mamba
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: Cell1_analysis.xlsx
+Selected features: ['Energy_aaa', 'Mean_aaa', 'Kurtosis_aad', 'Mean_add', 'Std_add', 'Skewness_add', 'Mean_dda', 'DVVA']
+Sequence length: 6
+Number of observations: 78
+Number of sequences: 73
+
+Data partition:
+Training set:   43 samples [0-42]
+Validation set: 15 samples [43-57]
+Test set:       15 samples [58-72]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 8
+Number of Mamba blocks: 5
+Model dimension: 64
+State dimension: 16
+Kernel size: 4
+Expansion factor: 2
+Fully connected dimension: 64
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [  1/300] | Train Loss: 8.101570 | Val Loss: 0.079495
+Epoch [  5/300] | Train Loss: 0.367608 | Val Loss: 1.161655 
+Epoch [ 10/300] | Train Loss: 0.016880 | Val Loss: 0.013200 
+Epoch [ 15/300] | Train Loss: 0.048026 | Val Loss: 0.088976 
+Epoch [ 20/300] | Train Loss: 0.005318 | Val Loss: 0.000214
+Epoch [ 25/300] | Train Loss: 0.000311 | Val Loss: 0.003383 
+Epoch [ 30/300] | Train Loss: 0.000168 | Val Loss: 0.001400 
+
+Early stopping triggered after 20 consecutive epochs without improvement in validation loss.
+Best validation loss: 0.000038 (Epoch 11)
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000011
+RMSE: 0.003259
+MAE:  0.002800
+MAPE: 0.3662%
+R²:   0.804666
+
+Prediction file: Mamba-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 3.27 s
+Total parameters: 165,033
+Inference time: 0.2783 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

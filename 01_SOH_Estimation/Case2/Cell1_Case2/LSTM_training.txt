@@ -1,0 +1,75 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: Oxford_Cell1
+Case: Case2
+Model: LSTM
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: Cell1_analysis.xlsx
+Selected features: ['Energy_aaa', 'Mean_aaa', 'Kurtosis_aad', 'Mean_add', 'Std_add', 'Skewness_add', 'Mean_dda', 'DVVA']
+Sequence length: 6
+Number of observations: 78
+Number of sequences: 73
+
+Data partition:
+Training set:   43 samples [0-42]
+Validation set: 15 samples [43-57]
+Test set:       15 samples [58-72]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 8
+Hidden dimension: 64
+Number of LSTM layer: 2
+Fully connected dimension: 64
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.0001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [1/300] - Train Loss: 0.180833, Val Loss: 0.234642
+Epoch [10/300] - Train Loss: 0.004071, Val Loss: 0.019977
+Epoch [20/300] - Train Loss: 0.000347, Val Loss: 0.012942
+Epoch [30/300] - Train Loss: 0.000467, Val Loss: 0.008167
+Epoch [40/300] - Train Loss: 0.000435, Val Loss: 0.005164
+Epoch [50/300] - Train Loss: 0.000156, Val Loss: 0.004920
+Epoch [60/300] - Train Loss: 0.000403, Val Loss: 0.002278
+
+Early stopping triggered at epoch 62.
+Best validation loss: 0.000693
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000311
+RMSE: 0.017628
+MAE:  0.017182
+MAPE: 2.2402%
+R²:   -4.714349
+
+Prediction file: LSTM-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 1.76 s
+Total parameters: 49,469
+Inference time: 0.0876 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

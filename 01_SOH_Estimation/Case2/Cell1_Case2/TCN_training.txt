@@ -1,0 +1,78 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: Oxford_Cell1
+Case: Case2
+Model: TCN
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: Cell1_analysis.xlsx
+Selected features: ['Energy_aaa', 'Mean_aaa', 'Kurtosis_aad', 'Mean_add', 'Std_add', 'Skewness_add', 'Mean_dda', 'DVVA']
+Sequence length: 6
+Number of observations: 78
+Number of sequences: 73
+
+Data partition:
+Training set:   43 samples [0-42]
+Validation set: 15 samples [43-57]
+Test set:       15 samples [58-72]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 8
+TCN channels: [64, 64, 64]
+Kernel size: 3
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.0001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [1/300] - Train Loss: 0.095429, Val Loss: 0.076935
+Epoch [10/300] - Train Loss: 0.000564, Val Loss: 0.016607
+Epoch [20/300] - Train Loss: 0.000095, Val Loss: 0.004617
+Epoch [30/300] - Train Loss: 0.000133, Val Loss: 0.001861
+Epoch [40/300] - Train Loss: 0.000091, Val Loss: 0.001730
+Epoch [50/300] - Train Loss: 0.000093, Val Loss: 0.000342
+Epoch [60/300] - Train Loss: 0.000246, Val Loss: 0.000065
+Epoch [70/300] - Train Loss: 0.000161, Val Loss: 0.000315
+Epoch [80/300] - Train Loss: 0.000084, Val Loss: 0.001241
+Epoch [90/300] - Train Loss: 0.000164, Val Loss: 0.000114
+Epoch [100/300] - Train Loss: 0.000179, Val Loss: 0.000114
+
+Early stopping triggered at epoch 103.
+Best validation loss: 0.000034
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000015
+RMSE: 0.003897
+MAE:  0.003581
+MAPE: 0.4676%
+R²:   0.720703
+
+Prediction file: TCN-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 11.28 s
+Total parameters: 67,437
+Inference time: 0.2904 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================

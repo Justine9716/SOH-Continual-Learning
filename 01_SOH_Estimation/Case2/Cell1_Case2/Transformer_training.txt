@@ -1,0 +1,78 @@
+======================================================================
+EXPERIMENT LOG
+======================================================================
+Dataset: Oxford_Cell1
+Case: Case2
+Model: Transformer
+Python version: 3.12.7
+PyTorch version: 2.7.0+cpu
+Random seed: 42
+
+======================================================================
+Data Configuration
+======================================================================
+Data file: Cell1_analysis.xlsx
+Selected features: ['Energy_aaa', 'Mean_aaa', 'Kurtosis_aad', 'Mean_add', 'Std_add', 'Skewness_add', 'Mean_dda', 'DVVA']
+Sequence length: 6
+Number of observations: 78
+Number of sequences: 73
+
+Data partition:
+Training set:   43 samples [0-42]
+Validation set: 15 samples [43-57]
+Test set:       15 samples [58-72]
+
+======================================================================
+Model and Training Configuration
+======================================================================
+Input dimension: 8
+Feed-forward dimension: 128
+Number of attention heads: 4
+Number of encoder layers: 3
+Fully connected dimension: 80
+Output dimension: 1
+Optimizer: Adam
+Maximum epochs: 300
+Batch size: 12
+Learning rate: 0.001
+Weight decay: 0.0001
+Early stopping patience: 20
+
+======================================================================
+Training History
+======================================================================
+Epoch [  1/300] | Train Loss: 0.154736 | Val Loss: 0.339165
+Epoch [  5/300] | Train Loss: 0.006574 | Val Loss: 0.001704 
+Epoch [ 10/300] | Train Loss: 0.000630 | Val Loss: 0.000908 
+Epoch [ 15/300] | Train Loss: 0.000439 | Val Loss: 0.002103 
+Epoch [ 20/300] | Train Loss: 0.000132 | Val Loss: 0.000182 
+Epoch [ 25/300] | Train Loss: 0.000075 | Val Loss: 0.000236 
+Epoch [ 30/300] | Train Loss: 0.000036 | Val Loss: 0.000369
+Epoch [ 35/300] | Train Loss: 0.000038 | Val Loss: 0.000382
+Epoch [ 40/300] | Train Loss: 0.000030 | Val Loss: 0.000446 
+
+Early stopping triggered after 20 consecutive epochs without improvement in validation loss.
+Best validation loss: 0.000182 (Epoch 20)
+
+======================================================================
+Test Performance
+======================================================================
+MSE:  0.000023
+RMSE: 0.004797
+MAE:  0.004243
+MAPE: 0.5541%
+R²:   0.576767
+
+Prediction file: Transformer-Case2_prediction.xlsx
+
+======================================================================
+Computational Efficiency
+======================================================================
+Training time: 2.89 s
+Total parameters: 143,127
+Inference time: 0.1352 ms/sample
+Inference repetitions: 50
+
+======================================================================
+Experiment completed successfully.
+======================================================================
